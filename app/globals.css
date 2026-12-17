@@ -5,12 +5,12 @@
   --navy: #163e68;
   --white: #ffffff;
   --light: #f5f8fc;
-  --text: #172b3a;
+  --text: #172b45;
   --muted: #64748b;
   --line: #dce5ef;
   --paper: #f5f8fc;
-  --background: #f5f8fc;
-  --foreground: #172b3a;
+  --background: #ffffff;
+  --foreground: #172b45;
   --brand: #087dd6;
   --brand-dark: #163e68;
 }
@@ -30,9 +30,37 @@
   --color-paper: var(--paper);
   --font-sans: var(--font-body);
   --font-display: var(--font-display);
+  --animate-dropdown: dropdown 0.2s ease-out;
+  --animate-fade-up: fade-up 0.55s ease-out both;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  html {
+    scroll-behavior: smooth;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+html {
+  overflow-x: clip;
 }
 
 body {
+  min-width: 0;
+  overflow-x: clip;
   background: var(--background);
   color: var(--foreground);
   font-family: var(--font-body), "Segoe UI", sans-serif;
@@ -41,4 +69,38 @@ body {
 ::selection {
   background: #bedaf1;
   color: var(--navy);
+}
+
+@keyframes dropdown {
+  from {
+    opacity: 0;
+    transform: translateY(-4px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fade-up {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.motion-safe\:animate-fade-up {
+  @media (prefers-reduced-motion: no-preference) {
+    animation: var(--animate-fade-up);
+  }
+}
+
+.motion-safe\:animate-dropdown {
+  @media (prefers-reduced-motion: no-preference) {
+    animation: var(--animate-dropdown);
+  }
 }
