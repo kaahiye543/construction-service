@@ -3,8 +3,27 @@ import { company } from "@/lib/site";
 
 const defaultDescription = company.hero.description;
 
+/** Production URL for SEO. Uses your env override, then Vercel system URLs, then localhost. */
 export function getSiteUrl(): string {
-  return process.env.NEXT_PUBLIC_SITE_URL?.replace(/\/$/, "") ?? "http://localhost:3000";
+  const custom = process.env.NEXT_PUBLIC_SITE_URL?.trim().replace(/\/$/, "");
+  if (custom) return custom;
+
+  const vercelProduction = process.env.VERCEL_PROJECT_PRODUCTION_URL?.trim().replace(
+    /\/$/,
+    "",
+  );
+  if (vercelProduction) {
+    return vercelProduction.startsWith("http")
+      ? vercelProduction
+      : `https://${vercelProduction}`;
+  }
+
+  const vercelDeploy = process.env.VERCEL_URL?.trim().replace(/\/$/, "");
+  if (vercelDeploy) {
+    return `https://${vercelDeploy}`;
+  }
+
+  return "http://localhost:3000";
 }
 
 type PageMetadataInput = {
