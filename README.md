@@ -33,4 +33,4 @@ npm start
 - `/services/[slug]` — Service detail (10 routes)
 - `/contact` — Contact form (client validation; delivery not wired)
 
-Contact form does not send email until backend or email integration is configured.
+Contact form does not send email until backend or email integration is configured.# construction-service
