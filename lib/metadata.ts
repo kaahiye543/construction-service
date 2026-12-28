@@ -20,7 +20,14 @@ export function getSiteUrl(): string {
 
   const vercelDeploy = process.env.VERCEL_URL?.trim().replace(/\/$/, "");
   if (vercelDeploy) {
-    return `https://${vercelDeploy}`;
+    return vercelDeploy.startsWith("http")
+      ? vercelDeploy
+      : `https://${vercelDeploy}`;
+  }
+
+  const netlify = process.env.URL?.trim().replace(/\/$/, "");
+  if (netlify) {
+    return netlify.startsWith("http") ? netlify : `https://${netlify}`;
   }
 
   return "http://localhost:3000";
