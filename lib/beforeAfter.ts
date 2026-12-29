@@ -25,14 +25,14 @@ export const beforeAfterSection = {
  */
 export const beforeAfterPairs: BeforeAfterPair[] = [
   {
-    id: "renovation-01",
-    title: "Interior refresh (demonstration layout)",
+    id: "redo-site-to-design",
+    title: "Site coordination and completed design",
     description:
-      "Replace these images with matching REDO before and after photos for a real project.",
-    beforeSrc: "/images/before-after/renovation-before-01.jpg",
-    afterSrc: "/images/before-after/renovation-after-01.jpg",
-    beforeAlt: "Demonstration image representing a space before renovation",
-    afterAlt: "Demonstration image representing a space after renovation",
+      "REDO team on site paired with a finished building visualization from REDO design services.",
+    beforeSrc: "/images/projects/redo-team-onsite.jpg",
+    afterSrc: "/images/projects/redo-apartment-g8.jpg",
+    beforeAlt: "REDO professional team coordinating work on a construction site",
+    afterAlt: "REDO architectural visualization of a completed apartment building design",
     isDemonstration: true,
   },
 ];

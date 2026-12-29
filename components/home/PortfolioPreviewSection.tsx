@@ -15,7 +15,7 @@ export function PortfolioPreviewSection() {
         <SectionHeading
           eyebrow="Portfolio"
           title="Selected projects"
-          description="Project concepts across construction, renovation, design, landscaping, and real estate."
+          description="REDO projects across construction, design, and real estate in Mogadishu and beyond."
           align="center"
         />
         <ul className="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">

@@ -35,14 +35,12 @@ export const companyIntroSection = {
     "Discover REDO Construction & Real Estate Company and our commitment to construction, renovation, design and real estate services.",
 } as const;
 
-/** Replace `source: null` when `public/videos/company-introduction.mp4` is added. */
 export const companyIntroductionVideo: VideoEntry = {
   id: "company-introduction",
   title: "REDO Company Introduction",
   description: companyIntroSection.description,
-  poster: "/images/construction.jpg",
-  source: null,
-  // source: { type: "local", src: "/videos/company-introduction.mp4" },
+  poster: "/images/projects/redo-marketing-flyer.jpg",
+  source: { type: "local", src: "/videos/company-introduction.mp4" },
 };
 
 /**
@@ -50,25 +48,34 @@ export const companyIntroductionVideo: VideoEntry = {
  * Only entries with a non-null `source` appear on the site.
  */
 export const showcaseVideos: VideoEntry[] = [
-  // Example (keep commented until you have real REDO footage):
-  // {
-  //   id: "showcase-construction",
-  //   title: "Construction progress",
-  //   description: "REDO construction delivery on site.",
-  //   category: "construction",
-  //   poster: "/images/construction.jpg",
-  //   source: { type: "local", src: "/videos/construction/example.mp4" },
-  // },
+  {
+    id: "showcase-site-work-01",
+    title: "Construction on site",
+    description: "REDO construction progress and delivery on an active project.",
+    category: "construction",
+    poster: "/images/projects/redo-team-onsite.jpg",
+    source: { type: "local", src: "/videos/construction/site-work-01.mp4" },
+  },
+  {
+    id: "showcase-site-work-02",
+    title: "Building work in progress",
+    description: "Site footage from REDO construction and building services.",
+    category: "construction",
+    poster: "/images/projects/redo-apartment-g8.jpg",
+    source: { type: "local", src: "/videos/construction/site-work-02.mp4" },
+  },
 ];
 
 /** Optional per-service videos (slug keys match `lib/site.ts`). */
 export const serviceVideos: Partial<Record<string, VideoEntry>> = {
-  // "painting-services": {
-  //   id: "painting-services",
-  //   title: "Painting Services",
-  //   poster: "/images/painting.jpg",
-  //   source: { type: "local", src: "/videos/painting/example.mp4" },
-  // },
+  construction: {
+    id: "construction-service-video",
+    title: "REDO Construction",
+    description: "Construction delivery with professional staff on site.",
+    category: "construction",
+    poster: "/images/projects/redo-team-onsite.jpg",
+    source: { type: "local", src: "/videos/construction/site-work-01.mp4" },
+  },
 };
 
 export function isVideoReady(entry: VideoEntry): boolean {

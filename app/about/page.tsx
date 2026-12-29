@@ -31,7 +31,7 @@ export default function AboutPage() {
             />
             <div className="relative aspect-[4/3] overflow-hidden rounded-2xl">
               <Image
-                src="/images/construction.jpg"
+                src="/images/projects/redo-marketing-flyer.jpg"
                 alt="Construction professionals at work on a building project"
                 fill
                 className="object-cover"

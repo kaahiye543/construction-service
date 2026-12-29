@@ -16,8 +16,8 @@ export default function ProjectsPage() {
     <>
       <PageBanner
         title="Our Projects"
-        description="Explore REDO project concepts across construction, renovation, design, landscaping, and real estate. Replace imagery with verified REDO photography when available."
-        image="/images/construction.jpg"
+        description="Explore REDO construction, design, and real estate projects — company-supplied photography and architectural visualizations."
+        image="/images/projects/redo-apartment-g8.jpg"
       />
       <section className="py-16 sm:py-20">
         <Container>

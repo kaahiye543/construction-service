@@ -100,7 +100,7 @@ export const services: Service[] = [
     summary: "Building work carried out with professional staff and tools.",
     description:
       "Construction delivery draws on professional staff and quality tools to execute building work safely and to project requirements.",
-    image: "/images/construction.jpg",
+    image: "/images/projects/redo-team-onsite.jpg",
   },
   {
     slug: "real-estate-construction-consulting",
@@ -181,9 +181,9 @@ export const processSteps = [
 export const strengths = whyChoose.slice(0, 2);
 
 export const images = {
-  hero: "/images/hero.jpg",
-  about: "/images/about.jpg",
-  cta: "/images/cta.jpg",
+  hero: "/images/projects/redo-team-onsite.jpg",
+  about: "/images/projects/redo-marketing-flyer.jpg",
+  cta: "/images/projects/redo-apartment-g8.jpg",
 } as const;
 
 export const mainNav = [
